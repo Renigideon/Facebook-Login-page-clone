@@ -1,0 +1,114 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+.facebook{
+    width: 250px;
+}
+.header{
+  background-color: rgba(234, 240, 244, 0.682);
+    padding-left: 15%;
+    padding-top: 17%;
+   height: 800px;
+    
+}
+.text{
+  
+    font-weight: lighter;
+    font-size: 35px;
+}
+.sidebox{
+    position:relative;
+    left: 800px;
+    bottom: 630px;
+    width: 400px;
+    height: 380px;
+    
+    border-radius: 5px;
+    text-align: center;
+    background-color: white;
+box-shadow: 1px 1px 5px;
+}
+.email{
+    margin-top: 15px;
+    width: 380px;
+    height: 45px;
+    border-radius: 5px;
+}
+.Password{
+    width: 380px;
+    height: 45px;
+    border-radius: 5px;
+}
+.btn{
+    margin: 10px;
+     width: 380px;
+    height: 45px;
+    border-radius: 5px;
+    font-size: 19px;
+    font-weight: bold;
+}
+.text-primary{
+   padding-top: 25px;
+   text-decoration-line: none;
+}
+.card{
+    position: relative;
+    top: 30px;
+    margin-left: 15px;
+     text-align: center;
+     width: 380px;
+}
+.btn-success{
+    position: relative;
+    top: 48px;
+    margin: 10px;
+     width: 380px;
+    height: 45px;
+    border-radius: 5px;
+    font-size: 19px;
+    font-weight: bold;
+
+}
+.content{
+    position: relative;
+    left: 843px;
+    bottom: 610px;
+    
+}
+.col{
+    color: black;text-decoration-line: none;
+}
+.footer{
+ position: relative;
+ bottom: 400px;
+
+   
+    background-color: white;
+    color: rgba(0, 0, 0, 0.383);
+}
+.lang{
+    padding-left: 14%;
+    
+}
+h5{
+    display: inline-block;
+    margin: 8px;
+    font-size: 14px;
+}
+hr{
+     padding-left: 14%;
+     width: 1010px;
+}
+h4,a{
+    font-size: 14px;
+    text-decoration-line: none;
+    color: rgba(128, 128, 128, 0.626);
+}
+.copy{
+    padding-top: 5px;
+    padding-left: 14%;
+    font-size: 13px;
+}
+
